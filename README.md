@@ -3,8 +3,7 @@ A passionate Full Stack Developer focused on turning ideas into modern, high-per
 </p> <p align="center">
   <a href="https://www.linkedin.com/in/lucas-macedo-6655042a1/" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/></a>
   <a href="mailto:8lucascm@gmail.com" target="_blank"><img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Badge"/></a>
-  <a href="https://vercel.app" target="_blank"><img src="https://shields.io" alt="Portfolio Badge"/></a>
-
+  <a href="https://portfolio-feytn-s-projects.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio Badge"/></a>
 </p>
 
 ---
